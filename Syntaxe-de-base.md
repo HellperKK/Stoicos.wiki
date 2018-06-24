@@ -1,0 +1,17 @@
+Le syntaxe du stoicos est assez simple et peux être décrite en un ensemble de 4 éléments : 
+
+## Des valeurs simples
+
+* Des entiers comme 10 42 ou -37
+* Des flottants comme 10.1 42. ou -37.483
+* Des booléen comme true et false
+* Des chaines de caractères (ou string) comme "Ceci est une chaine" ou "J'aime le chocolat"
+* Des tableaux (ou arrays) comme [1 2 3 4 5] ou [1 [2 3 4] 5] (un tableau étant une valeur contenant d'autres valeurs)
+
+Ainsi que d'autres valeurs dont on parlera plus tard !
+
+## Appel de fonction
+
+La brique élémentaire du stoicos est les appels de fonctions. Un appel se fait par l'inscription du nom d'une fonction suivit d'une lise de valeurs, ses arguments. Par exemple, on a pu voir *println "Bonjour le monde"* qui utilise la fonction *println* et en argument la chaine de caractère *"Bonjour le monde"*.
+
+De plus, une fonction est une autre valeur de base et il est tout à fait possible d'utilisier une fonction comme argument d 'une autre fonction et faire par exemple *println println*
