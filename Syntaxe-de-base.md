@@ -12,10 +12,10 @@ Ainsi que d'autres valeurs dont on parlera plus tard !
 
 ## Appel de fonction
 
-La brique élémentaire du stoicos est les appels de fonctions. Un appel se fait par l'inscription du nom d'une fonction suivit d'une lise de valeurs, ses arguments. Par exemple, on a pu voir *println "Bonjour le monde"* qui utilise la fonction *println* et en argument la chaine de caractère *"Bonjour le monde"*.
+La brique élémentaire du stoicos est les appels de fonctions. Un appel se fait par l'inscription du nom d'une fonction suivit d'une lise de valeurs, ses arguments. Par exemple, on a pu voir **println "Bonjour le monde"** qui utilise la fonction **println** et en argument la chaine de caractère **"Bonjour le monde"**.
 
-De plus, une fonction est une autre valeur de base et il est tout à fait possible d'utilisier une fonction comme argument d 'une autre fonction et faire par exemple *println println*
+De plus, une fonction est une autre valeur de base et il est tout à fait possible d'utilisier une fonction comme argument d 'une autre fonction et faire par exemple **println println**
 
 ## Fonctions imbriquées
 
-Aussi, chaque fonction retourne une valeur qui peut être utilisée pour une autre fonction qui elle même retorune une valeur... par exemple 2 + 3 \* 5 calcule 3 * 5 avant d'effectuer 2 + 7, utilisant le résultat du premier calcul dans le second. En Stoicos, ce calcul s'écrire en écrivant le premier appel, puis l'entourer de parenthèses et utiliser le tout dans le second calcul, donnant *+ 2 (\* 3 5)*. De même, si on souhaitait afficher le résultat avec println on pourrait faire **println (+ 2 (\* 3 5))**
+Aussi, chaque fonction retourne une valeur qui peut être utilisée pour une autre fonction qui elle même retorune une valeur... par exemple 2 + 3 \* 5 calcule 3 * 5 avant d'effectuer 2 + 7, utilisant le résultat du premier calcul dans le second. En Stoicos, ce calcul s'écrire en écrivant le premier appel, puis l'entourer de parenthèses et utiliser le tout dans le second calcul, donnant **+ 2 (\* 3 5)**. De même, si on souhaitait afficher le résultat avec println on pourrait faire **println (+ 2 (\* 3 5))**
