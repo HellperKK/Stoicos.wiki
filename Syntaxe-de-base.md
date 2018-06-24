@@ -18,4 +18,4 @@ De plus, une fonction est une autre valeur de base et il est tout à fait possib
 
 ## Fonctions imbriquées
 
-Aussi, chaque fonction retourne une valeur qui peut être utilisée pour une autre fonction qui elle même retorune une valeur... par exemple 2 + 3 \* 5 calcule 3 * 5 avant d'effectuer 2 + 7, utilisant le résultat du premier calcul dans le second. En Stoicos, ce calcul s'écrire en écrivant le premier appel, puis l'entourer de parenthèses et utiliser le tout dans le second calcul, donnant *+ 2 (\* 3 5)*
+Aussi, chaque fonction retourne une valeur qui peut être utilisée pour une autre fonction qui elle même retorune une valeur... par exemple 2 + 3 \* 5 calcule 3 * 5 avant d'effectuer 2 + 7, utilisant le résultat du premier calcul dans le second. En Stoicos, ce calcul s'écrire en écrivant le premier appel, puis l'entourer de parenthèses et utiliser le tout dans le second calcul, donnant *+ 2 (\* 3 5)*. De même, si on souhaitait afficher le résultat avec println on pourrait faire **println (+ 2 (\* 3 5))**
