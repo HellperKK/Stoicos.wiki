@@ -21,4 +21,7 @@ De plus, une fonction est une autre valeur de base et il est tout à fait possib
 Aussi, chaque fonction retourne une valeur qui peut être utilisée pour une autre fonction qui elle même retorune une valeur... par exemple 2 + 3 \* 5 calcule 3 * 5 avant d'effectuer 2 + 7, utilisant le résultat du premier calcul dans le second. En Stoicos, ce calcul s'écrire en écrivant le premier appel, puis l'entourer de parenthèses et utiliser le tout dans le second calcul, donnant **+ 2 (\* 3 5)**. De même, si on souhaitait afficher le résultat avec println on pourrait faire **println (+ 2 (\* 3 5))**
 
 ## Block
-Un block est une valeur contenant d'autres valeurs délimitées par des {} comme **{(println "Hello")}**. Son rôle principal est de contenir du code dont l’évaluation n'est pas directe, par exemple dans une condition où cette dernière n'est pas sûre. Une fois évalué un block retourne la dernière valeur qu'il évalue.
+Un block est une valeur contenant d'autres valeurs délimitées par des {} comme **{(println "Hello") (println "world")}**. Son rôle principal est de contenir du code dont l’évaluation n'est pas directe, par exemple dans une condition où cette dernière n'est pas sûre. Une fois évalué un block retourne la dernière valeur qu'il évalue.
+
+## Saut de ligne
+Une particularité du stoicos est que le code est évalué ligne par ligne. Cependant avec les imbrications de fonction une ligne peut facilement devenir très longue. Dans ce cas il est possible de couper une ligne en plusieurs fragments en faisant en sorte que chaque ligne après la première commence par une espace ou une tabulation.
