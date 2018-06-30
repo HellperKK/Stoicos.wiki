@@ -12,7 +12,9 @@ Ainsi que d'autres valeurs dont on parlera plus tard !
 
 ## Appel de fonction
 
-La brique élémentaire du stoicos est les appels de fonctions. Un appel se fait par l'inscription du nom d'une fonction suivit d'une lise de valeurs, ses arguments. Par exemple, on a pu voir **println "Bonjour le monde"** qui utilise la fonction **println** et en argument la chaine de caractère **"Bonjour le monde"**.
+La brique élémentaire du stoicos est les appels de fonctions. Un appel se fait par l'inscription du nom d'une fonction suivit d'une lise de valeurs, ses arguments. Par exemple, on a pu voir 
+> println "Bonjour le monde"
+qui utilise la fonction **println** et en argument la chaine de caractère **"Bonjour le monde"**.
 
 De plus, une fonction est une autre valeur de base et il est tout à fait possible d’utiliser une fonction comme argument d 'une autre fonction et faire par exemple **println println**
 
