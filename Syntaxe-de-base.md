@@ -22,7 +22,7 @@ qui utilise la fonction **println** et en argument la chaine de caractère **"Bo
 De plus, une fonction est une autre valeur de base et il est tout à fait possible d’utiliser une fonction comme argument d 'une autre fonction et faire par exemple
 > println println
 
-Ce qui n'a pas vraiment beaucoup de sens dans ce as précis mais qui peut se révéler plus utile dans des cas plus concrets que nous verrons plus tard
+Ce qui n'a pas vraiment beaucoup de sens dans ce cas précis mais qui peut se révéler plus utile dans des cas plus concrets que nous verrons plus tard
 
 ## Fonctions imbriquées
 
