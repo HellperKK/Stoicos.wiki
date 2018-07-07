@@ -1,0 +1,19 @@
+## Qu'est-ce ce qu'une variable ?
+
+Une variable est souvent comparée à une boite contenant une valeur. En ce sens, elle remplis alors trois rôles : 
+
+* Donner un nom à une valeur ce qui rend plus compréhensible son utilisation
+* Suivre les variations de la valeur contenue
+* Travailler avec des valeurs qu'on ne connait pas précisément
+
+Par exemple dans le code
+> println "Bonjour le monde"
+
+la valeur affichée sera toujours la même. Elle est donc **constante**. On pourrait cependant imaginer un autre programme demandant à l'utilisateur de rentrer un nom puis saluant le même nom. Le programme se ferait comme ceci
+
+> = :nom (input)\
+> println "Bonjour" nom
+
+Dans la première ligne on réutilise la fonction input pour demander une entrée à l'utilisateur. Le résultat est ensuite assigné à la valeur nom par le biais de la fonction **=**. Dans la seconde, on utilise la fonction **println** pour affiche Bonjour suivit du nom qu'on a récupéré précédemment.
+
+On notera une différence au niveau de la variable puisqu'on utilise d'abord **:nom** puis **nom**. C'est du au fait que le premier fait référence à la variable nom par le biais d'un symbole, tandis que le second fait référence au **contenu** de la variable nom.
