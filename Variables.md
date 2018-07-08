@@ -28,4 +28,4 @@ cependant si on désire modifier à un moment cette valeur, par exemple pour en 
 > = :rayon 10\
 > = :perimetre (\*. 2 rayon pi)
 
-on peut alors modifier directement la variable pi pour affecter tout calcul y faisant référence. De plus l'utilisation d'un nom dans le caulcul permet de lui donner plus de sens, en particulier si la valeur en question est arbitraire.
+on peut alors modifier directement la variable pi pour affecter tout calcul y faisant référence. De plus l'utilisation d'un nom dans le caulcul permet de lui donner plus de sens, en particulier si la valeur en question est arbitraire comme pour la variable rayon.
