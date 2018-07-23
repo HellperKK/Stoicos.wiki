@@ -8,7 +8,7 @@ Le syntaxe du stoicos est assez simple et peux être décrite en un ensemble de 
 * Des booléen comme true et false
 * Des chaines de caractères (ou string) comme "Ceci est une chaine" ou "J'aime le chocolat"
 * Des symboles comme :hello ou :mister_jack
-* Des tableaux (ou arrays) comme [1 2 3 4 5] ou [1 [2 3 4] 5] (un tableau étant une valeur contenant d'autres valeurs séparées par des espaces)
+* Des tableaux (ou arrays) comme [1 2 3 4 5] ou [1 [2 3 4] "cinq"] (un tableau étant une valeur contenant d'autres valeurs séparées par des espaces)
 
 Ainsi que d'autres valeurs dont on parlera plus tard !
 

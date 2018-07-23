@@ -26,15 +26,15 @@ On notera une différence au niveau de la variable puisqu'on utilise d'abord **:
 Un autre exemple, si on souhaite effecteur pas mal de calculs utilisant une valeur commune, par exemple des calcul trigonométriques utilisant pi. On pourrait très bien se contenter d'utiliser 3.14 dès que nécéssaire et faire
 
 ```
-= :perimetre (\*. 2 10 3.14)
+= :perimetre (*. 2 10 3.14)
 ```
 
 cependant si on désire modifier à un moment cette valeur, par exemple pour en changer la précision, il faudra modifier toutes les occurence de 3.14 dans le code, ce qui peut être long et fastidieux. En faisant plutôt
 
 ```
-= :pi 3.14\
-= :rayon 10\
-= :perimetre (\*. 2 rayon pi)
+= :pi 3.14
+= :rayon 10
+= :perimetre (*. 2 rayon pi)
 ```
 
 On peut alors modifier directement la variable pi pour affecter tout calcul y faisant référence. De plus l'utilisation d'un nom dans le caulcul permet de lui donner plus de sens, en particulier si la valeur en question est arbitraire comme pour la variable rayon.
