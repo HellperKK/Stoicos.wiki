@@ -45,7 +45,6 @@ Un block est une valeur contenant d'autres valeurs délimitées par des {} comme
 Une particularité du Stoicos est que le code est évalué ligne par ligne. Cependant avec les imbrications de fonction une ligne peut facilement devenir très longue. Dans ce cas il est possible de couper une ligne en plusieurs fragments en faisant en sorte que chaque fragment après le premier commence par une espace ou une tabulation.
 
 Par exemple le code suivant
-
 ```
 println (+ 2 (* 3 5))
 ```

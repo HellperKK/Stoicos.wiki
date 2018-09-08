@@ -13,7 +13,6 @@ println "Bonjour le monde"
 ```
 
 la valeur affichée sera toujours la même. Elle est donc **constante**. On pourrait cependant imaginer un autre programme demandant à l'utilisateur de rentrer un nom puis saluant le même nom. Le programme se ferait comme ceci
-
 ```
 = :nom (input)
 println "Bonjour" nom
@@ -24,13 +23,11 @@ Dans la première ligne on réutilise la fonction input pour demander une entré
 On notera une différence au niveau de la variable puisqu'on utilise d'abord **:nom** puis **nom**. C'est du au fait que le premier fait référence à la **variable** nom par le biais d'un symbole, tandis que le second fait référence au **contenu** de la variable nom.
 
 Un autre exemple, si on souhaite effecteur pas mal de calculs utilisant une valeur commune, par exemple des calcul trigonométriques utilisant pi. On pourrait très bien se contenter d'utiliser 3.14 dès que nécéssaire et faire
-
 ```
 = :perimetre (*. 2 10 3.14)
 ```
 
 cependant si on désire modifier à un moment cette valeur, par exemple pour en changer la précision, il faudra modifier toutes les occurence de 3.14 dans le code, ce qui peut être long et fastidieux. En faisant plutôt
-
 ```
 = :pi 3.14
 = :rayon 10
