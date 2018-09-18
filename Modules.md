@@ -3,3 +3,14 @@ Si la variables permettent de contenir des valeurs, cela peut devenir delicat qu
 Pour corriger ceci, les modules offrent une solution à la fois simple et efficace.
 
 Un module est une valeur spécial contenant plusieurs valeurs nommée. Et qui une fois stocké dans une variable permet l'accès d'une valeur nommé par la syntaxe `variable.nom` . Pour reprendre l'exemple des fonction length, celle pour les chaines des caractère se trouve dans le module `String` et est accessible via `String.length` et celle sur les tableaux l'est via `Array.length`.
+
+En outre, voici la liste des modules présents par défaut :+1: 
+
+* Array pour les tableaux
+* String pour les chaines de caractères
+* Struct pour les modules
+* File pour les fichiers
+* Games pour la création de jeux
+* Math pour les fonction mathématiques
+
+On nottera d'ailleur que chaque module voit sont nom commencer par une majucule et que son nom représente soit le type de donnée qu'il manipule, soit sa fonction.
