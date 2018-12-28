@@ -39,7 +39,11 @@ println (+ 2 (* 3 5))
 ```
 
 ## Block
-Un block est une valeur contenant d'autres valeurs délimitées par des {} comme **{(println "Hello") "world"}**. Son rôle principal est de contenir du code dont l’évaluation n'est pas directe, par exemple dans une condition où cette dernière n'est pas sûre. Une fois évalué un block retourne la dernière valeur qu'il évalue.
+Un block est une valeur contenant d'autres valeurs délimitées par des {} comme
+```
+{(println "Hello") "world"}
+```
+Son rôle principal est de contenir du code dont l’évaluation n'est pas directe, par exemple dans une condition où cette dernière n'est pas sûre. Une fois évalué un block retourne la dernière valeur qu'il évalue.
 
 ## Saut de ligne
 Une particularité du Stoicos est que le code est évalué ligne par ligne. Cependant avec les imbrications de fonction une ligne peut facilement devenir très longue. Dans ce cas il est possible de couper une ligne en plusieurs fragments en faisant en sorte que chaque fragment après le premier commence par une espace ou une tabulation.
