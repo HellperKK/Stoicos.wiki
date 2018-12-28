@@ -13,7 +13,7 @@ En outre, voici la liste des modules présents par défaut :
 * String pour les chaines de caractères
 * Struct pour les modules
 * File pour les fichiers
-* Games pour la création de jeux
+* Game pour la création de jeux
 * Math pour les fonction mathématiques
 * Map pour les dictionnaires
 
