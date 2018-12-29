@@ -3,7 +3,7 @@ Téléchargez le fichier Stocos.exe et placer le dans le dossier de votre projet
 Puis créez un fichier nommé Main.txt et placez dans celui-ci le contenu suivant :
 ```
  println "Bonjour le monde"
- input
+ input ""
 ```
 
 La première ligne affichera "Bonjour le monde" dans la console. Comme le programme

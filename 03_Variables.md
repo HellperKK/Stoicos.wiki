@@ -14,7 +14,7 @@ println "Bonjour le monde"
 
 la valeur affichée sera toujours la même. Elle est donc **constante**. On pourrait cependant imaginer un autre programme demandant à l'utilisateur de rentrer un nom puis saluant le même nom. Le programme se ferait comme ceci
 ```
-= :nom (input)
+= :nom (input "Quel est botre nom ? ")
 println "Bonjour" nom
 ```
 
