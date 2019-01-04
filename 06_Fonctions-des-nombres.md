@@ -1,5 +1,5 @@
 
-## Précision sur la gestion des nombres
+# Précision sur la gestion des nombres
 En Stoicos, les nombres entiers et décimaux ne sont pas traités de la même manière.
 En effet pour des raison de design il existe deux sets de fonctions, une dédiée aux entiers et une autre aux décimaux.
 Par exemple la fonction `+` attends des entiers pour en retourner la somme, c'est à dire qu'en lui donnant autre chose qu'un entier, la valeur sera alors
@@ -15,17 +15,17 @@ Pour utiliser des nombres décimaux dans une formule, il suffit simplement de su
 println (+. 1.7 0.34)
 ```
 Voici donc la liste des fonctions de manipulation des nombres /
-## Fonctions sur les entiers
+# Fonctions sur les entiers
  - *+* : additionne deux entiers ou plus et retourne le résultat.
  - *\** : multiplie deux entiers ou plus et retourne le résultat.
  - *-* : soustrait consécutivement au premier entier donné tous les entiers suivants.
  - */* : divise consécutivement le premier entier donné par tous les entiers suivants.
  -  *%* : donne le modulo du premier entier par le second.
 
-## Fonctions sur les décimaux
- - *+.* : additionne deux entiers ou plus et retourne le résultat.
- - *\*.* : multiplie deux entiers ou plus et retourne le résultat.
- - *-.* : soustrait consécutivement au premier entier donné tous les entiers suivants.
- - */.* : divise consécutivement le premier entier donné par tous les entiers suivants.
- -  *%.* : donne le modulo du premier entier par le second.
- - *\*** : retourne le premier entier à la puissance du second.
+# Fonctions sur les décimaux
+ - *+.* : additionne deux décimaux ou plus et retourne le résultat.
+ - *\*.* : multiplie deux décimaux ou plus et retourne le résultat.
+ - *-.* : soustrait consécutivement au premier décimal donné tous les entiers suivants.
+ - */.* : divise consécutivement le premier décimal donné par tous les entiers suivants.
+ -  *%.* : donne le modulo du premier décimal par le second.
+ - *\*** : retourne le premier décimal à la puissance du second.
