@@ -25,7 +25,7 @@ Voici donc la liste des fonctions de manipulation des nombres /
 # Fonctions sur les décimaux
  - *+.* : additionne deux décimaux ou plus et retourne le résultat.
  - *\*.* : multiplie deux décimaux ou plus et retourne le résultat.
- - *-.* : soustrait consécutivement au premier décimal donné tous les entiers suivants.
- - */.* : divise consécutivement le premier décimal donné par tous les entiers suivants.
+ - *-.* : soustrait consécutivement au premier décimal donné tous les décimaux suivants.
+ - */.* : divise consécutivement le premier décimal donné par tous les décimaux suivants.
  -  *%.* : donne le modulo du premier décimal par le second.
  - *\*** : retourne le premier décimal à la puissance du second.
