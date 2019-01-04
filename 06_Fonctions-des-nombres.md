@@ -14,7 +14,7 @@ Pour utiliser des nombres décimaux dans une formule, il suffit simplement de su
 # Affiche 1.7 + 0.34 donc 2.04
 println (+. 1.7 0.34)
 ```
-Voici donc la liste des fonctions de manipulation des nombres /
+Voici donc la liste des fonctions de manipulation des nombres :
 # Fonctions sur les entiers
  - *+* : additionne deux entiers ou plus et retourne le résultat.
  - *\** : multiplie deux entiers ou plus et retourne le résultat.
