@@ -1,4 +1,3 @@
-
 # Précision sur la gestion des nombres
 En Stoicos, les nombres entiers et décimaux ne sont pas traités de la même manière.
 En effet pour des raison de design il existe deux sets de fonctions, une dédiée aux entiers et une autre aux décimaux.

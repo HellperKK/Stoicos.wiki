@@ -1,6 +1,6 @@
 # Sur windows
 Téléchargez le fichier Stocos.exe et placez le dans le dossier de votre projet.
-Puis créez un fichier nommé Main.txt et placez dans celui-ci le contenu suivant :
+Puis créez au même endroit un fichier nommé Main.txt et placez dans celui-ci le contenu suivant :
 ```
  println "Bonjour le monde"
  input ""

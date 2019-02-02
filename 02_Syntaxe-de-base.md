@@ -1,4 +1,3 @@
-
 Le syntaxe du stoicos est assez simple et peux être décrite en un ensemble de 5 éléments :
 
 ## Des valeurs simples

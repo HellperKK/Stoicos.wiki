@@ -1,5 +1,4 @@
-
-## Qu'est-ce ce qu'une variable ?
+# Qu'est-ce ce qu'une variable ?
 
 Une variable est souvent comparée à une boite contenant une valeur. En ce sens, elle remplis alors trois rôles :
 

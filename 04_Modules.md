@@ -1,4 +1,3 @@
-
 # De la limite des variables
 Si la variables permettent de contenir des valeurs, cela peut devenir delicat quand il y a de nombreuses valeurs à gérer. Par exemple plus d'une cinquantaine de valeur (principalement des fonctions) sont définies par défauts dans leur propre variables. De plus, certaines fonction pourraient avoir des noms en conflit quand leur fonction est similaire, comme la fonction length pour compter soit les caractères d'une chaine de caractères soit les éléments d'un tableau.
 
