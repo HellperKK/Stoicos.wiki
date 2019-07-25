@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 Le syntaxe du Stoicos est assez simple et peux être décrite en un ensemble de 5 éléments :
-=======
-Le syntaxe du stoicos est assez simple et peux être décrite en un ensemble de 5 éléments :
->>>>>>> 1fb72d04de6c716dea2428a93223f76cd7309752
 
 ## Des valeurs simples
 
