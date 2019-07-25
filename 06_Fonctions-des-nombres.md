@@ -1,8 +1,7 @@
-
 # Précision sur la gestion des nombres
 En Stoicos, les nombres entiers et décimaux ne sont pas traités de la même manière.
-En effet pour des raison de design il existe deux sets de fonctions, une dédiée aux entiers et une autre aux décimaux.
-Par exemple la fonction `+` attends des entiers pour en retourner la somme, c'est à dire qu'en lui donnant autre chose qu'un entier, la valeur sera alors
+En effet pour des raisons de design il existe deux sets de fonctions, une dédiée aux entiers et une autre aux décimaux.
+Par exemple la fonction `+` attend des entiers pour en retourner la somme, c'est à dire qu'en lui donnant autre chose qu'un entier, la valeur sera alors
 convertie afin de garantir la nature de la valeur retournée. Si des nombres décimaux sont donnés alors ces derniers seront tronqués. Par exemple :
 ```
 # Affiche 1 + 0 donc 1
