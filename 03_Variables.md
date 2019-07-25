@@ -1,6 +1,10 @@
 # Qu'est-ce ce qu'une variable ?
 
+<<<<<<< HEAD
 Une variable est souvent comparée à une boite contenant une valeur. En ce sens, elle remplit alors trois rôles :
+=======
+Une variable est souvent comparée à une boite contenant une valeur. En ce sens, elle remplis alors trois rôles :
+>>>>>>> 1fb72d04de6c716dea2428a93223f76cd7309752
 
 * Donner un nom à une valeur ce qui rend plus compréhensible son utilisation
 * Suivre les variations de la valeur contenue
