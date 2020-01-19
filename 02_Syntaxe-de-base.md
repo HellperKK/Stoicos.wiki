@@ -18,12 +18,15 @@ La brique élémentaire du Stoicos consiste en des appels de fonctions. Un appel
 println "Bonjour le monde"
 ```
 
-qui utilise la fonction **println** et en argument la chaîne de caractères **"Bonjour le monde"**.
+qui utilise la fonction **println** et en argument la chaîne de caractères **"Bonjour le monde"**. Cette façond d'appeler des fonctions est ce qui s'appelle la notation préfixée du fait que l'opérateur précède ses arguments.
+Ainsi, on en fera jamais `1 + 2` mais toujours `+ 1 2`
 
 De plus, une fonction est une autre valeur de base et il est tout à fait possible d’utiliser une fonction comme argument d'une autre fonction et faire par exemple
 ```
 println println
 ```
+
+La compréhension des fonctions est PRIMORDIALE pour pouvoir utilsier le langage stoicos. En effet les fonctions permettent d'effectuer des cations comme un affichage dans le console, mais aussi aussi de modifier des données pour en générer des nouvelles.
 
 ## Fonctions imbriquées
 
