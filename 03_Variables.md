@@ -21,7 +21,7 @@ Dans la première ligne, on réutilise la fonction input pour demander une entr�
 
 On notera une différence au niveau de la variable puisqu'on utilise d'abord **:nom** puis **nom**. C'est dû au fait que le premier fait référence à la **variable** nom par le biais d'un symbole, tandis que le second fait référence au **contenu** de la variable nom.
 
-Un autre exemple, si on souhaite effecteur pas mal de calculs utilisant une valeur commune, par exemple des calculs trigonométriques utilisant pi. On pourrait très bien se contenter d'utiliser 3.14 dès que nécéssaire et faire
+Un autre exemple, si on souhaite effectuer pas mal de calculs utilisant une valeur commune, par exemple des calculs trigonométriques utilisant pi. On pourrait très bien se contenter d'utiliser 3.14 dès que nécéssaire et faire
 ```
 = :perimetre (*. 2 10 3.14)
 ```
